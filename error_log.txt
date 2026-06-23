@@ -1,0 +1,11 @@
+
+[2026-06-23 01:33:59.016952]
+URL: https://jsonplaceholder.typicode.com/invalid-endpoint
+Status: 404
+Error: Non-200 response
+--------------------------------------------------
+
+[2026-06-23 02:54:36.787364]
+URL: https://jsonplaceholder.typicode.com/invalid
+ERROR: Status 404
+----------------------------------------
